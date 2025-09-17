@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation_exercise_Parallel_Suite" thread-count="5" parallel="classes">
+
+    <test name="LoginTest">
+        <classes>
+            <class name="org.AutomationExercise.runners.TestRunner"/>
+        </classes>
+    </test>
+
+
+</suite>
